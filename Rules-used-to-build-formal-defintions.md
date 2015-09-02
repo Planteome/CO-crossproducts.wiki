@@ -61,7 +61,22 @@ Time related traits.
         affects_quality “time” (PATO) (duration, onset, ...)
         attribute_of Process or a Trait (CO, TO or GO)
 
-ex: Flowering time == Time of emergence of first flower == TIME x Trait 
+examples: 2 propositions 
+
+* Flowering time: Flowering time == Time of emergence of first flower == TIME x Trait 
+
+        occurs_in Whole Plant (PO)
+        affects_quality “time” (PATO)
+        attribute_of {
+		        occurs_in Flower (PO)
+                        affects_quality Onset (PATO)
+		        }
+
+* Flowering time: time of X development stage
+
+        occurs_in Whole Plant (PO)
+        affects_quality “time” (PATO)
+        attribute_of “whole plant flowering stage ” (PO)
 
 ## Physiological traits
 Similar to morphological traits
