@@ -1,3 +1,5 @@
+Draft of the "rules" used to build the formal definitions of the Crop Ontology traits.
+
 ## Morphological traits
 #### Simple traits 
 
@@ -5,7 +7,6 @@ are defined as plant entity + attribute
 
         occurs_in Plant Entity (PO)
         affects_quality Quality (PATO)
-
 
 #### Contents 
 
