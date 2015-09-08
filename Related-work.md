@@ -14,6 +14,7 @@ Trait is a Realizable Entity (dependent continuant)??
 
 From Barry's slides (Truth of graphs, 2014): Measurement Datum is about a (Quality inheres in Independent Continuant) or (Process has participant Independent Continuant) and is concretized by a Quality (value)
 
+proposition: Plant Trait is defined as a Quality and inheres_in (Plant Anatomical Entity or plant structure development stage) 
 
 ### How traits (or related "concepts") are modeled in other ontologies?
 
@@ -33,7 +34,7 @@ Defines abnormal phenotypes
 Abnormal Phenotype has part (quality and inheres in part of some organism and has modifier some abnormal)
 
 Note: some subclasses of Abnormal Phenotype (the ones related to processes) are defined as followed:
-Abnormal Phenotype has part (quality and inheres in part of some Biological Process and has modifier some abnormal). I thus wonder if that means that a process can be a part of an organism, so an occurrent can be part of a continuant??? BFO2 Reference introduces the relations continuant_part_of and occurrent_part_of, where domains and ranges are continuant for the former and occurrent for the later.
+Abnormal Phenotype has part (quality and inheres in part of some Biological Process and has modifier some abnormal). I thus wonder if that means that a process can be a part of an organism, so an occurrent can be part of a continuant??? BFO2 Reference introduces the relations continuant_part_of and occurrent_part_of, where domains and ranges are continuant for the former and occurrent for the latter.
 
 #### OBA (Ontology of Biological Attributes)
 
