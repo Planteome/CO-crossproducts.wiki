@@ -11,7 +11,9 @@ Trait: exact synonym: Quality: A dependent entity that inheres in a bearer by vi
 #### Trait in BFO
 
 Trait is a Realizable Entity (dependent continuant)??
-Trait is a Measurement datum (IAO) so it's a Generally Dependent Continuant?? From Barry's slides (but I cannot remember which ones....): Measurement Datum is about a (Quality inheres in ...) or (Process has participant ...)
+
+From Barry's slides (Truth of graphs, 2014): Measurement Datum is about a (Quality inheres in Independent Continuant) or (Process has participant Independent Continuant) and is concretized by a Quality (value)
+
 
 ### How traits (or related "concepts") are modeled in other ontologies?
 
