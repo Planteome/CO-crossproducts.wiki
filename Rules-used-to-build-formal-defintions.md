@@ -1,27 +1,25 @@
 Draft of the "rules" used to build the formal definitions of the Crop Ontology traits.
+Currently under revision
 
 ## Morphological traits
 #### Simple traits 
 
 are defined as plant entity + attribute
 
-        occurs_in Plant Entity (PO)
-        affects_quality Quality (PATO)
+        Quality (PATO) and inheres_in Plant Entity (PO) 
 
 #### Contents 
 
 are defined as plant entity + compound + attribute (composition, content, concentration…)
 
-        occurs_in Plant Entity (PO)
-        affects_quality “Composition” (PATO)
-        attribute_of compound (Chebi)
+         “Composition” (PATO) and inheres_in (compound (Chebi) and part_of Plant Entity (PO))
 
 #### Categorical traits
 
 case-by-case basis….
 		
-        occurs_in Plant Entity (PO)
-        affects_quality hard to determine sometimes
+        Quality (hard to determine sometimes) and inheres_in Plant Entity (PO)
+        
 
 Ex: branching habit, Growth form, pod beak (somehow related to the shape of the pod beak, if any), seed ends (somehow related to the shape of the seed),…
 
