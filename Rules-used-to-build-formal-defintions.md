@@ -12,7 +12,7 @@ are defined as plant entity + attribute
 
 are defined as plant entity + compound + attribute (composition, content, concentration…)
 
-         “Composition” (PATO) and inheres_in (compound (Chebi) and part_of Plant Entity (PO))
+         “Composition” (PATO) and inheres_in (compound (Chebi) and part_of Plant Entity)
 
 #### Categorical traits
 
