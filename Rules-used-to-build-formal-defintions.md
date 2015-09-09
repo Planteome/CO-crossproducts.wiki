@@ -24,6 +24,7 @@ case-by-case basis….
 Ex: branching habit, Growth form, pod beak (somehow related to the shape of the pod beak, if any), seed ends (somehow related to the shape of the seed),…
 
 #### How to deal with ratio or proportion? 
+From OBA:
         occurs_in Plant Entity (PO)
         affects_quality “proportionality to” (PATO)
         attribute_of Trait1 (CO or TO)
@@ -40,42 +41,28 @@ How to deal with Qualifier (e.g. Leaf Dry Weight,…)?
 
 are defined as disease name (PDO = crop+pathogen+disease name)  + one or more plant part + attribute (severity, resistance…)
 
-        occurs_in Plant Entity1 (PO) (OR occurs_in Plant Entity2 (PO), if several entities)
-        affects_quality “resistance” (PATO)
-        stressor disease (PDO)
+        "resistance” (PATO) and s_depends_on (Whole Plant and Disease (PDO))
 
 ## Abiotic stress 
 
 are defined as plant part (whole plant?) + stress + tolerance or resistance (interchangeable terms)
 
-        occurs_in Plant Entity (PO)
-        affects_quality “resistance to” (PATO)
-        stressor abiotic stress (EO)
+        “resistance to” (PATO) and s_depends_on (Whole Plant (PO) and Stress (EO))
 
 ## Phenological traits
 
 Time related traits.
 
-        occurs_in Plant Entity (PO)
-        affects_quality “time” (PATO) (duration, onset, ...)
-        attribute_of Process or a Trait (CO, TO or GO)
+        “time” (PATO) (duration, onset, ...) 
+        and s_depends_on (Development Stage and has_participant Whole Plant (PO))
+        
 
 examples: 2 propositions 
 
 * Flowering time: Flowering time == Time of emergence of first flower == TIME x Trait 
-
-        occurs_in Whole Plant (PO)
-        affects_quality “time” (PATO)
-        attribute_of {
-		        occurs_in Flower (PO)
-                        affects_quality Onset (PATO)
-		        }
-
+     
 * Flowering time: time of X development stage
 
-        occurs_in Whole Plant (PO)
-        affects_quality “time” (PATO)
-        attribute_of “whole plant flowering stage ” (PO)
 
 ## Physiological traits
 Similar to morphological traits
