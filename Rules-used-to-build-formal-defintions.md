@@ -60,7 +60,8 @@ Time related traits.
         “time” (PATO) (duration, onset, ...) 
         and s_depends_on (Development Stage and has_participant Whole Plant (PO))
         
-
+Flowering is a process. Development Stage is time related so maybe it is an occurrent. But can it be considered as a process????
+ 
 examples: 2 propositions 
 
 * Flowering time: Flowering time == Time of emergence of first flower == TIME x Trait 
