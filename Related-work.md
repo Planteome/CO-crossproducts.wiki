@@ -14,7 +14,7 @@ Trait is a Realizable Entity (dependent continuant)??
 
 From Barry's slides (Truth of graphs, 2014): Measurement Datum is about a (Quality inheres in Independent Continuant) or (Process has participant Independent Continuant) and is concretized by a Quality (value)
 
-proposition: Plant Trait is defined as a Quality and inheres_in (Plant Anatomical Entity or plant structure development stage) 
+proposition: Plant Trait is defined as a Quality and inheres_in ((Plant Anatomical Entity and part_of Plant Anatomical Entity or plant structure development stage) or (Process and has_participant Plant Anatomical Entity or plant structure development stage  ))
 
 ### How traits (or related "concepts") are modeled in other ontologies?
 
