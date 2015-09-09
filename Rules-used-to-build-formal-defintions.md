@@ -50,10 +50,13 @@ are defined as plant part (whole plant?) + stress + tolerance or resistance (int
 
         “resistance to” (PATO) and s_depends_on (Whole Plant (PO) and Stress (EO))
 
-## Phenological traits
+## Phenological traits???
 
 Time related traits.
 
+        “time” (PATO) (duration, onset, ...) 
+        and s_depends_on ("Flowering" and has_participant Development Stage(PO))
+        OR???
         “time” (PATO) (duration, onset, ...) 
         and s_depends_on (Development Stage and has_participant Whole Plant (PO))
         
