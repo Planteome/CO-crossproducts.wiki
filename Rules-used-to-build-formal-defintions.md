@@ -1,6 +1,10 @@
 Draft of the "rules" used to build the formal definitions of the Crop Ontology traits.
 Currently under revision
 
+## Plant Trait
+
+       Quality and s_depends_on (Process or (Plant Entity or part_of Plant Entity))
+
 ## Morphological traits
 #### Simple traits 
 
