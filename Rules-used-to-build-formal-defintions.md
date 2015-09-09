@@ -25,6 +25,7 @@ Ex: branching habit, Growth form, pod beak (somehow related to the shape of the 
 
 #### How to deal with ratio or proportion? 
 From OBA:
+
         occurs_in Plant Entity (PO)
         affects_quality “proportionality to” (PATO)
         attribute_of Trait1 (CO or TO)
