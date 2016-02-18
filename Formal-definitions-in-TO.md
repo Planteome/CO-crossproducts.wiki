@@ -1,4 +1,4 @@
-This page aims at listing the design patterns used in TO.
+This page aims at listing the design patterns used in TO. The goal is to unify the existing patterns, to validate them, in order to use them as templates for TermGenie.
 
 ## “Simple” Morphological traits
      [‘physical object quality’ (PATO:0001241)] and inheres_in [PO|GO]
